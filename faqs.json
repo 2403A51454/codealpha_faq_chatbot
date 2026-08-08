@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What are the college timings?",
+        "answer": "The college timings are from 9:00 AM to 5:00 PM."
+    },
+    {
+        "question": "When does the college start?",
+        "answer": "The college starts at 9:00 AM."
+    },
+    {
+        "question": "When does the college end?",
+        "answer": "The college ends at 5:00 PM."
+    },
+    {
+        "question": "How can I apply for admission?",
+        "answer": "You can apply for admission through the college admission portal or by contacting the admission office."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "answer": "Commonly required documents include academic certificates, identification proof, photographs, and other documents specified by the college."
+    },
+    {
+        "question": "Where is the admission office?",
+        "answer": "The admission office is located on the college campus. Please contact the college reception for the exact location."
+    },
+    {
+        "question": "How can I contact the college?",
+        "answer": "You can contact the college through its official phone number, email address, or website."
+    },
+    {
+        "question": "Is there a library in the college?",
+        "answer": "Yes, the college provides library facilities for students."
+    },
+    {
+        "question": "What are the library timings?",
+        "answer": "The library timings depend on the college schedule. Please check with the library for the current timings."
+    },
+    {
+        "question": "Is WiFi available on campus?",
+        "answer": "Campus WiFi availability depends on the facilities provided by the institution."
+    },
+    {
+        "question": "Are scholarships available?",
+        "answer": "Scholarships may be available based on eligibility criteria. Students should contact the administration or scholarship office for details."
+    },
+    {
+        "question": "How can I apply for a scholarship?",
+        "answer": "Students can apply for eligible scholarships through the college scholarship office or the relevant scholarship portal."
+    },
+    {
+        "question": "Does the college provide hostel facilities?",
+        "answer": "Hostel facilities may be available for students. Contact the college administration for availability and admission details."
+    },
+    {
+        "question": "Is transportation available?",
+        "answer": "Transportation facilities depend on the college. Please contact the administration for available routes and schedules."
+    },
+    {
+        "question": "How can I contact the administration?",
+        "answer": "You can contact the administration through the college office during working hours."
+    }
+]
